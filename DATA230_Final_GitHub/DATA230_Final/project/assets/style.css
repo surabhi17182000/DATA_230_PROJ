@@ -1,0 +1,22 @@
+body { margin: 0; background: #F7F7F8; font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: #1F2937; }
+.page { max-width: 1500px; margin: 0 auto; padding: 18px 24px 40px; }
+.header h1 { margin: 4px 0 6px; font-size: 28px; }
+.header p { margin: 0 0 14px; color: #4B5563; font-size: 14px; max-width: 1100px; }
+.filters { display: flex; flex-wrap: wrap; gap: 14px 28px; background: #FFFFFF; border: 1px solid #E5E7EB;
+           border-radius: 10px; padding: 12px 16px; margin-bottom: 14px; }
+.filter { display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+.filter.wide { min-width: 320px; flex: 1; }
+.filter label { font-weight: 600; font-size: 13px; color: #374151; }
+.filter input[type="checkbox"], .filter input[type="radio"] { margin-right: 4px; }
+.filter .dash-checklist label, .filter .dash-radioitems label { margin-right: 12px; font-weight: 400; }
+.kpis { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin-bottom: 14px; }
+.kpi { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 10px; padding: 10px 14px; }
+.kpi-label { font-size: 12px; color: #6B7280; }
+.kpi-value { font-size: 24px; font-weight: 600; margin-top: 2px; }
+.kpi-note { font-size: 11px; color: #9CA3AF; min-height: 14px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+.card { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 10px; padding: 12px 14px; }
+.card h4 { margin: 2px 0 6px; font-size: 15px; }
+.note { font-size: 12px; color: #6B7280; margin: 4px 0 0; }
+@media (max-width: 1100px) { .row { grid-template-columns: 1fr; } .kpis { grid-template-columns: repeat(3, 1fr); } }
+.map-toggle label { margin-right: 14px; font-size: 13px; }

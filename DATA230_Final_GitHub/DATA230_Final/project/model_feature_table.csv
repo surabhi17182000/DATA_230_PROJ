@@ -1,0 +1,18 @@
+﻿#,feature,existing / derived,source column(s),encoding,missing values
+1,bedrooms,Existing,bedroom_count,Ordered number 0-5 (Studio = 0),Rows with missing/unreadable labels dropped (~0.35%)
+2,bathrooms,Existing,bathroom_count,"Private bathrooms: Shared = 0, 1, 1.5, 2, 2.5, 3",Rows with missing/unreadable labels dropped (~0.3%)
+3,unit_count,Existing,unit_count,Numeric,0 -> missing; median (train) + flag
+4,submission_year,Existing,submission_year,Numeric,None missing
+5,base_rent_includes_water_sewer,Existing,same,0/1,None missing
+6,base_rent_includes_natural_gas,Existing,same,0/1,None missing
+7,base_rent_includes_electricity,Existing,same,0/1,None missing
+8,base_rent_includes_refuse_recycling,Existing,same,0/1,None missing
+9,past_occupancy,Existing,past_occupancy,Category: Yes / No / Unknown (one-hot),Blank -> 'Unknown' (no imputation)
+10,analysis_neighborhood,Existing,analysis_neighborhood,One-hot; neighborhoods < 100 train rows grouped,13 missing rows dropped
+11,supervisor_district,Existing,supervisor_district,"One-hot (labels, not numbers)",None missing after neighborhood drop
+12,square_footage_midpoint,Derived,square_footage,"Band midpoint (4000+ -> 4,000)",Median for same bedroom type (train) + flag
+13,property_age,Derived,"year_property_built, submission_year",Numeric (years),Median (train) + flag
+14,tenancy_years,Derived,"occupancy date / year, submission_year",Numeric (years); ranged labels -> band values,Median (train) + flag
+15,tenancy_estimated,Derived,occupancy year labels,0/1 (tenancy from a range),None missing
+16,latitude,Derived,point,Numeric (nearest mid-block point),None missing
+17,longitude,Derived,point,Numeric (nearest mid-block point),None missing

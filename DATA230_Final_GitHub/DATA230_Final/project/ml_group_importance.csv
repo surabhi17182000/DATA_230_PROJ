@@ -1,0 +1,7 @@
+group,features,MAE increase (USD),sd
+Reporting year,submission_year,21.63,0.4
+Utilities included,"base_rent_includes_water_sewer, base_rent_includes_natural_gas, base_rent_includes_electricity, base_rent_includes_refuse_recycling",59.88,1.24
+Building,"property_age, unit_count",88.64,1.74
+Location,"latitude, longitude, analysis_neighborhood, supervisor_district",142.95,2.08
+Tenancy,"tenancy_years, tenancy_estimated, past_occupancy",280.75,2.95
+Unit size,"bedrooms, bathrooms, square_footage_midpoint",492.03,3.65

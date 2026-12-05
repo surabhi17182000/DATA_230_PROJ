@@ -1,0 +1,33 @@
+value,median_predicted_rent,case
+Studio,2058.263942882778,unit type
+1 bed,2699.9418949323504,unit type
+2 bed,3379.0058102571634,unit type
+3 bed,4966.890228313694,unit type
+4 bed,5389.32065056764,unit type
+0,2828.251058108242,tenancy (current tenant)
+1,2742.1165303682774,tenancy (current tenant)
+3,2668.7137507290017,tenancy (current tenant)
+5,2632.475844771473,tenancy (current tenant)
+10,2456.431963979814,tenancy (current tenant)
+15,2046.6680826817696,tenancy (current tenant)
+20,1805.493843939163,tenancy (current tenant)
+30,1342.566785905915,tenancy (current tenant)
+40,1144.578177007152,tenancy (current tenant)
+5,3109.760200162962,building age
+15,2984.207186461504,building age
+30,2804.7386434104947,building age
+50,2764.8201847369996,building age
+75,2786.7927737632426,building age
+100,2863.985303182435,building age
+115,2724.983947581651,building age
+125,2713.6754683022978,building age
+1,3158.0648538691685,units in building
+4,2842.8633882477325,units in building
+10,2769.7984391161112,units in building
+30,2773.241394482564,units in building
+75,2799.9885721542587,units in building
+150,2771.7298310903193,units in building
+300,2778.829040217361,units in building
+None included,2915.5819168191993,utilities
+Water + refuse,2660.025073999952,utilities
+All four,2521.6135611428813,utilities
